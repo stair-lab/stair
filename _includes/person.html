@@ -1,0 +1,22 @@
+{%- assign p = include.person -%}
+<li class="person">
+  {%- if p.photo %}
+  <img src="{{ '/assets/people/' | append: p.photo | relative_url }}" alt="" width="112" height="112" loading="lazy">
+  {%- else %}
+  {%- assign parts = p.name | split: " " %}
+  <span class="initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+  {%- endif %}
+  <span class="name">{{ p.name }}</span>
+  {%- if include.role %}
+  <span class="role">{{ include.role }}</span>
+  {%- endif %}
+  {%- if p.website or p.scholar or p.x or p.linkedin or p.github %}
+  <span class="links">
+    {%- if p.website %}<a href="{{ p.website }}" aria-label="{{ p.name }}: website" title="Website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a>{% endif %}
+    {%- if p.scholar %}<a href="https://scholar.google.com/citations?user={{ p.scholar }}" aria-label="{{ p.name }}: Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg></a>{% endif %}
+    {%- if p.x %}<a href="https://x.com/{{ p.x }}" aria-label="{{ p.name }}: X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>{% endif %}
+    {%- if p.linkedin %}<a href="https://www.linkedin.com/in/{{ p.linkedin }}" aria-label="{{ p.name }}: LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v9M5 5v.5M10 19v-9M10 14c0-5 9-5 9 0v5"/></svg></a>{% endif %}
+    {%- if p.github %}<a href="https://github.com/{{ p.github }}" aria-label="{{ p.name }}: GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></a>{% endif %}
+  </span>
+  {%- endif %}
+</li>

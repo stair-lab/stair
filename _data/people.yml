@@ -1,0 +1,200 @@
+# Everyone on the People page. To add yourself, copy an entry and edit it.
+#
+#   - name: Ada Lovelace
+#     photo: ada-lovelace.jpg      # square, about 320 px, saved in assets/people/
+#     website: https://example.org
+#     scholar: XXXXXXXXXXXX        # the user= part of your Google Scholar link
+#     x: handle
+#     linkedin: handle
+#     github: handle
+#
+# Everything except name is optional. Within a group, keep last names in order.
+# When someone leaves, move their name to the alumni list below.
+
+faculty:
+  - name: Sanmi Koyejo
+    photo: sanmi-koyejo.jpg
+    website: https://cs.stanford.edu/~sanmi/
+
+postdocs:
+  - name: Youssef Allouah
+    photo: youssef-allouah.jpg
+    website: https://youssefallouah.com/
+  - name: Nivasini Ananthakrishnan
+  - name: Joachim Baumann
+    photo: joachim-baumann.jpg
+    website: http://joebaumann.org/
+    scholar: "0Eunq_cAAAAJ"
+    x: joabaum
+    linkedin: joachimbaumann
+  - name: Chris Hays
+    photo: chris-hays.jpg
+    website: https://johnchrishays.com/
+    scholar: "4w0cA2YAAAAJ"
+  - name: Hansol Lee
+  - name: Kavya Ravichandran
+  - name: Alex Spangher
+  - name: Zeyu Tang
+    photo: zeyu-tang.jpg
+    website: https://zeyu.one/
+    x: zeyu1tang
+    linkedin: zeyu-tang-trustworthy-ai
+  - name: Haoran Zhang
+
+phd_students:
+  - name: Ruhana Azam
+    photo: ruhana-azam.jpg
+  - name: Suhana Bedi
+    photo: suhana-bedi.jpg
+  - name: Nicole Chiou
+    photo: nicole-chiou.jpg
+  - name: Steven Dillmann
+    photo: steven-dillmann.jpg
+    website: https://stevendillmann.github.io/
+    github: StevenDillmann
+  - name: Natalie Dullerud
+    photo: natalie-dullerud.jpg
+  - name: Enyi Jiang
+    photo: enyi-jiang.jpg
+    website: https://enyijiang.github.io/
+    x: enyij2
+  - name: Joshua Kazdan
+    photo: joshua-kazdan.jpg
+  - name: Rui Li
+  - name: Ken Liu
+    photo: ken-liu.jpg
+    website: https://ai.stanford.edu/~kzliu
+    x: kenziyuliu
+    github: kenziyuliu
+  - name: Zachary Robertson
+    photo: zachary-robertson.jpg
+  - name: Rylan Schaeffer
+    photo: rylan-schaeffer.jpg
+    website: https://rylanschaeffer.github.io/
+  - name: Nikil Selvam
+    photo: nikil-selvam.jpg
+    website: https://www.nikilrs.com/
+    x: NikilSelvam
+  - name: Shannon Sequeira
+  - name: Colin Sullivan
+    photo: colin-sullivan.jpg
+    github: SullivanC19
+  - name: Sang Truong
+    photo: sang-truong.jpg
+    website: https://cs.stanford.edu/~sttruong/
+  - name: Alyssa Unell
+    photo: alyssa-unell.jpg
+    website: https://aunell.github.io/
+    x: AlyssaUnell
+  - name: Yibo Zhang
+    photo: yibo-zhang.jpg
+    website: https://yiboz.me/
+
+alumni:
+  - group: Postdocs
+    people:
+      - name: Pedro Cisneros-Velarde
+        website: https://sites.google.com/view/pcisnerosv
+      - name: Hejie Cui
+        website: https://hejiecui.com/
+      - name: Pablo D Robles Granda
+      - name: Farnaz Jahanbakhsh
+      - name: Anastasia Koloskova
+        website: https://koloskova.github.io/
+      - name: Jing Liu
+        website: https://www.linkedin.com/in/jing-liu-01587bb6
+      - name: Sean Plummer
+        website: https://www.linkedin.com/in/sean-plummer-a312a252/
+      - name: Angelina Wang
+        website: https://angelina-wang.github.io/
+  - group: PhD
+    people:
+      - name: Gaurush Hiranandani
+        website: https://gaurush.com/
+      - name: Berivan Isik
+        website: https://sites.google.com/view/berivanisik
+      - name: Juho Kim
+        website: https://www.linkedin.com/in/juhokim1219/
+      - name: Olawale Salaudeen
+        website: https://olawalesalaudeen.com
+      - name: Katherine Tsai
+        website: https://sites.google.com/view/katherinetsai/home
+      - name: Cong Xie
+        website: http://cx2.web.engr.illinois.edu/
+      - name: Peiye Zhuang
+        website: https://payeah.net/
+  - group: PhD rotations
+    people:
+      - name: HyunJi (Alex) Nam
+      - name: Krista Opsahl-Ong
+        website: https://kristaopsahlong.com/
+  - group: Master’s
+    people:
+      - name: Rittika Adhikari
+        website: https://rittika.dev/
+      - name: Rishika Agarwal
+        website: https://www.linkedin.com/in/rishikaiitk
+      - name: Daniel Calzada
+        website: https://www.linkedin.com/in/daniel-calzada-35476b93
+      - name: Andrew Chen
+      - name: Ping-Ko Chiu
+        website: https://www.linkedin.com/in/pingkoc
+      - name: Patrick Cole
+        website: https://www.linkedin.com/in/patrick-cole-611672163
+      - name: Shovik Guha
+      - name: Haroun Habeeb
+        website: https://www.linkedin.com/in/haroun-habeeb-7517089a
+      - name: Sameer Manchanda
+      - name: Cary Murray
+        website: https://www.linkedin.com/in/cmurray70
+      - name: Ashwin Ramesh
+        website: https://www.linkedin.com/in/ashwin-ramesh-48222a113
+      - name: Paul Ruales Rosero
+      - name: Francis Roxas
+      - name: Christopher Settles
+      - name: Pranava Singhal
+        website: https://sites.google.com/view/pranava/
+      - name: Raj Kiriti Velicheti
+      - name: Duke Vijitbenjaronk
+        website: https://www.linkedin.com/in/warut-vijit
+      - name: Meilu Yuan
+      - name: AiLing Zhang
+        website: https://www.linkedin.com/in/ailingzhang
+      - name: Yizhi Zhu
+        website: https://www.linkedin.com/in/yizhi-yeech-zhu-9a26a057
+      - name: Yuxuan Zou
+        website: https://www.linkedin.com/in/yuxuan-zou-496745100
+  - group: Undergraduate
+    people:
+      - name: Andrés Carranza-Moreno
+      - name: Bliss Chapman
+        website: https://www.linkedin.com/in/blissc
+      - name: Kshitij Gupta
+        website: https://www.linkedin.com/in/kshitijkgupta
+      - name: Maaz Jedh
+        website: https://www.linkedin.com/in/maaz-jedh-0b2787144
+      - name: Bowen Jiang
+        website: https://www.linkedin.com/in/bowen-jiang-6946b2187
+      - name: Samuel Kriman
+        website: https://www.linkedin.com/in/samuel-kriman-8a1992136
+      - name: Ran Li
+        website: https://www.linkedin.com/in/ran-li-477b37128
+      - name: Kabir Manghnani
+        website: https://cabosanlucas.github.io/kabir-manghnani-site
+      - name: Jatin Mathur
+        website: https://www.linkedin.com/in/jmathur
+      - name: Dhruv Pai
+      - name: Sam Pal
+      - name: Harshay Shah
+        website: https://www.linkedin.com/in/harshayshah
+      - name: Maohao Shen
+      - name: Kushal Thaman
+        website: https://kushalthaman.github.io/
+      - name: Xiaoyan Wang
+        website: https://www.linkedin.com/in/xiaoyan-wang
+      - name: Yun Wu
+      - name: Diwen Xu
+        website: https://www.linkedin.com/in/diwen-xu-2a6995187
+      - name: Nika Zahedi
+      - name: Heling Zhang
+        website: https://www.linkedin.com/in/heling-zhang-34a010107

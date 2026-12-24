@@ -1,11 +1,47 @@
-<!DOCTYPE html>
-<html lang="en" data-dark="false">
-  {% include head.html %}
-  <body>
-    {% include header.html %}
-    <main>
-      {% include content.html content=content %}
-    </main>
-    {% include footer.html %}
-  </body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.title %}
+<title>{{ page.title }} · {{ site.title }}, {{ site.tagline }}</title>
+{%- else %}
+<title>{{ site.title }} · {{ site.tagline }}</title>
+{%- endif %}
+<meta name="description" content="{{ page.description | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: site.tagline }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="{{ '/assets/logo/stair-badge.png' | absolute_url }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/logo/stair-badge.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/logo/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      {% include badge.html %}
+      <span><strong>{{ site.title }}</strong><small>{{ site.tagline }}</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ '/#research' | relative_url }}">Research</a>
+      <a href="{{ '/people/' | relative_url }}"{% if page.url == '/people/' %} aria-current="page"{% endif %}>People</a>
+      <a href="{{ '/papers/' | relative_url }}"{% if page.url == '/papers/' %} aria-current="page"{% endif %}>Papers</a>
+      <a href="{{ '/#news' | relative_url }}">News</a>
+      <a class="join" href="{{ '/join/' | relative_url }}"{% if page.url == '/join/' %} aria-current="page"{% endif %}>Join</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>{{ site.tagline }} · Gates Computer Science, Stanford University</span>
+    <span class="footer-links"><a href="https://github.com/{{ site.github }}">GitHub</a><a href="https://x.com/{{ site.x }}">X</a></span>
+  </div>
+</footer>
+</body>
 </html>

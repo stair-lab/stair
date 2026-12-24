@@ -1,0 +1,6 @@
+{%- assign p = include.paper -%}
+<li>
+  <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p>{{ p.authors }}</p>
+  <p class="venue">{{ p.venue }}{% if p.note %} · <strong>{{ p.note }}</strong>{% endif %}</p>
+</li>

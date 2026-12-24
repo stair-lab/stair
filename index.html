@@ -1,0 +1,68 @@
+---
+layout: default
+---
+<section class="hero wrap">
+  <div>
+    {% include kicker.html text="Stanford Computer Science" %}
+    <h1>When can people trust an AI system?</h1>
+    <p class="lead">STAIR studies the trust and safety of AI systems in the places people rely on them. Measurement is our engine: we build evaluations that hold up after deployment, then use them to find failures and fix them.</p>
+    <p class="actions"><a class="button" href="#research">Our research</a><a class="button outline" href="{{ '/join/' | relative_url }}">Join the lab</a></p>
+  </div>
+  <img src="{{ '/assets/photos/lab-dinner.jpg' | relative_url }}" alt="STAIR lab members at a Thanksgiving dinner, November 2026" width="1280" height="656">
+</section>
+
+<section id="research" class="wrap section">
+  {% include kicker.html text="Research" %}
+  <h2>Current research focus</h2>
+  <p class="note">{{ site.data.research.years }}. These areas change as projects and people do.</p>
+  <div class="areas">
+    {%- for a in site.data.research.areas %}
+    <article>
+      <h3>{{ a.name }}</h3>
+      <p>{{ a.question }}</p>
+      {%- if a.contact %}
+      <p class="contact">Contact: {{ a.contact }}</p>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap section">
+    {% include kicker.html text="Papers" %}
+    <h2>Selected papers</h2>
+    <ul class="papers columns">
+      {%- for p in site.data.papers limit: 6 %}
+      {% include paper.html paper=p %}
+      {%- endfor %}
+    </ul>
+    <p><a class="more" href="{{ '/papers/' | relative_url }}">More papers</a></p>
+  </div>
+</section>
+
+<section id="news" class="wrap section">
+  {% include kicker.html text="News" %}
+  <h2>Recent news</h2>
+  <dl class="news">
+    {%- for n in site.data.news limit: 5 %}
+    <div><dt>{{ n.date }}</dt><dd>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+
+<section class="wrap cards">
+  <div class="card join-card">
+    <div>
+      <h2>Join the lab</h2>
+      <p>How PhD applicants, Stanford students and postdocs can work with us.</p>
+    </div>
+    <a class="button invert" href="{{ '/join/' | relative_url }}">Read the guide</a>
+  </div>
+  <div class="card aims-card">
+    <p class="label">Related center</p>
+    <h2><svg viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="24" fill="#8C1515"/><path fill-rule="evenodd" fill="#fff" d="M64 22 L22 106 H44 L54 80 H74 L84 106 H106 Z M56 70 L64 40 L72 70 Z"/></svg>AIMS · AI Measurement Science</h2>
+    <p>A Stanford HAI center, also directed by Sanmi Koyejo.</p>
+    <a href="https://aims.stanford.edu">aims.stanford.edu</a>
+  </div>
+</section>

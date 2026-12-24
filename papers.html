@@ -1,0 +1,15 @@
+---
+layout: default
+title: Papers
+description: Selected papers from the STAIR lab at Stanford.
+---
+<div class="wrap page">
+  {% include kicker.html text="Papers" %}
+  <h1>Selected papers</h1>
+  <p class="lead">A short list. The full record is on <a href="{{ site.scholar | escape }}">Google Scholar</a>.</p>
+  <ul class="papers">
+    {%- for p in site.data.papers %}
+    {% include paper.html paper=p %}
+    {%- endfor %}
+  </ul>
+</div>

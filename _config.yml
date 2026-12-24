@@ -1,0 +1,16 @@
+title: STAIR
+tagline: Stanford Trustworthy AI Research
+description: STAIR is a Stanford Computer Science lab that studies when people can trust an AI system.
+url: https://stair.cs.stanford.edu
+baseurl: ""
+
+github: stair-lab
+x: stai_research
+scholar: https://scholar.google.com/citations?user=EaaOeJwAAAAJ&sortby=pubdate
+
+permalink: pretty
+exclude:
+  - README.md
+  - LICENSE.md
+  - vercel.json
+  - vendor

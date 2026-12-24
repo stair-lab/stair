@@ -1,0 +1,34 @@
+---
+layout: default
+title: People
+description: Faculty, postdocs, PhD students and alumni of the STAIR lab at Stanford.
+---
+<div class="wrap page">
+  {% include kicker.html text="People" %}
+  <h1>The lab</h1>
+
+  <h2>Faculty</h2>
+  <ul class="people">
+    {%- for p in site.data.people.faculty %}{% include person.html person=p role="Director" %}{% endfor -%}
+  </ul>
+
+  <h2>Postdocs</h2>
+  <ul class="people">
+    {%- for p in site.data.people.postdocs %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>PhD students</h2>
+  <ul class="people">
+    {%- for p in site.data.people.phd_students %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>Alumni</h2>
+  {%- for g in site.data.people.alumni %}
+  <h3>{{ g.group }}</h3>
+  <ul class="alumni">
+    {%- for p in g.people %}
+    <li>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</div>

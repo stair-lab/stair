@@ -1,0 +1,55 @@
+# Selected papers, newest first. The full list lives on Google Scholar.
+- title: "Position: Stop Automating Peer Review Without Rigorous Evaluation"
+  authors: Joachim Baumann, Jiaxin Pei, Sanmi Koyejo, Dirk Hovy
+  venue: ICML 2026
+  note: Oral
+  url: https://openreview.net/forum?id=128yyxUoRk
+- title: "Position: There are futures that benchmark-driven AI cannot see"
+  authors: Sobhan Lotfi, Ava Iranmanesh, Lachin Naghashyar, Ali Shirali, Fateme Nateghi Haredasht, et al.
+  venue: ICML 2026
+  note: Oral
+  url: https://openreview.net/forum?id=RzWlUbmRJi
+- title: "Item Response Scaling Laws: A Measurement Theory Approach for Efficient and Generalizable Neural Scaling Estimation"
+  authors: Sang T. Truong, Yuheng Tu, Rylan Schaeffer, Sanmi Koyejo
+  venue: ICML 2026
+  url: https://openreview.net/forum?id=QFgM1iNKmg
+- title: "Gaming Consensus: Coordinated Manipulation in Crowdsourced Fact-Checking"
+  authors: Nikil Roashan Selvam, Jay Baxter, Sophie Hilgard, Brad Miller, Keith Coleman, Ellen Vitercik, Sanmi Koyejo
+  venue: ICML 2026
+  url: https://openreview.net/forum?id=MMmO3hxYsK
+- title: "Holistic evaluation of large language models for medical tasks with MedHELM"
+  authors: Suhana Bedi, Hejie Cui, Miguel Fuentes, Alyssa Unell, Michael Wornow, et al.
+  venue: Nature Medicine 2026
+- title: "Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs"
+  authors: Angelina Wang, Michelle Phan, Daniel E. Ho, Sanmi Koyejo
+  venue: ACL 2025
+  note: Outstanding Paper
+  url: https://openreview.net/forum?id=KMYmbQm2CT
+- title: "How Do Large Language Monkeys Get Their Power (Laws)?"
+  authors: Rylan Schaeffer, Joshua Kazdan, John Hughes, Jordan Juravsky, Sara Price, et al.
+  venue: ICML 2025
+  note: Oral
+  url: https://openreview.net/forum?id=QqVZ28qems
+- title: "Machine Unlearning Doesn't Do What You Think: Lessons for Generative AI Policy, Research, and Practice"
+  authors: A. Feder Cooper, Christopher A. Choquette-Choo, Miranda Bogen, Matthew Jagielski, Katja Filippova, et al.
+  venue: NeurIPS 2025
+  note: Oral
+  url: https://openreview.net/forum?id=mnoZRGKUs3
+- title: "The Leaderboard Illusion"
+  authors: Shivalika Singh, Yiyang Nan, Alex Wang, Daniel D'souza, Sayash Kapoor, et al.
+  venue: NeurIPS 2025
+  url: https://openreview.net/forum?id=4Ae8edNqm0
+- title: "Certified Unlearning for Neural Networks"
+  authors: Anastasia Koloskova, Youssef Allouah, Animesh Jha, Rachid Guerraoui, Sanmi Koyejo
+  venue: ICML 2025
+  url: https://openreview.net/forum?id=3rWQlV3s1I
+- title: "Are Emergent Abilities of Large Language Models a Mirage?"
+  authors: Rylan Schaeffer, Brando Miranda, Sanmi Koyejo
+  venue: NeurIPS 2023
+  note: Outstanding Paper
+  url: https://openreview.net/forum?id=ITw9edRDlD
+- title: "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models"
+  authors: Boxin Wang, Weixin Chen, Hengzhi Pei, Chulin Xie, Mintong Kang, et al.
+  venue: NeurIPS 2023
+  note: Outstanding Paper
+  url: https://openreview.net/forum?id=LG70rL5zJU

@@ -1,0 +1,18 @@
+# Research areas on the home page. Edit freely; the areas are expected to change.
+years: 2026–27
+areas:
+  - name: Instruments and criteria
+    question: How do you build a valid test when the right answer is known?
+    contact: Joachim Baumann
+  - name: Adaptive and adversarial evaluation
+    question: How do you evaluate a system when there is no right answer, or the target keeps changing?
+    contact: Zeyu Tang, Youssef Allouah
+  - name: Theory, incentives and ecosystem
+    question: What happens to the field when everyone is evaluating?
+    contact: Chris Hays
+  - name: Health
+    question: How should AI be evaluated in healthcare and other regulated settings?
+    contact: Haoran Zhang
+  - name: Education
+    question: How should AI be evaluated in education, where people and systems adapt to each other?
+    contact: Hansol Lee
