@@ -206,6 +206,7 @@ phd_students:
 # Check this list every fall.
 student_collaborators:
   - name: Mike Hardy
+    photo: mike-hardy.jpg
     website: https://michaelhardy.org/
     scholar: "P3_JTiwAAAAJ"
   - name: Fangrui Huang
