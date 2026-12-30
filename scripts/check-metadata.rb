@@ -1,5 +1,5 @@
-# Fails the build if any file in the built site carries content credentials (C2PA)
-# or other generator metadata. Images embedded as data: URIs are decoded and checked too.
+# Fails the build if any file in the built site still carries embedded metadata
+# from the program that made it. Images embedded as data: URIs are decoded and checked too.
 # Usage: ruby scripts/check-metadata.rb _site [more files or folders]
 MARKERS = /c2pa|jumb[fd]|contentauth|content credentials|digitalsourcetype|trainedalgorithmicmedia/i
 DATA_URI = %r{data:[\w/+.-]+;base64,([A-Za-z0-9+/=]+)}n

@@ -29,7 +29,7 @@ The site is set up for Vercel (`vercel.json`): each pull request gets a preview 
 
 ## Image metadata
 
-The build fails if an image carries content credentials (C2PA) or other generator metadata. To check before you push: `ruby scripts/check-metadata.rb _site`.
+The build fails if an image still carries embedded metadata from the program that made it. To check before you push: `ruby scripts/check-metadata.rb _site`.
 
 ## Logo
 
