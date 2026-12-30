@@ -1,0 +1,21 @@
+# Research areas, in the order they appear on the Home and Papers pages.
+# They are broad on purpose, so they should not need yearly edits.
+# "id" links an area to its papers: use it as "theme" in papers.yml.
+- id: safety
+  name: Safety and security
+  about: How AI systems fail under adversarial prompts and harmful fine-tuning, and whether safeguards hold up.
+- id: evaluation
+  name: Evaluation and understanding
+  about: What a benchmark score really tells us, and what people do with models outside the lab.
+- id: behavior
+  name: Changing model behavior
+  about: Building models that keep learning at test time, align with human preferences, and can unlearn specific training data.
+- id: incentives
+  name: Theory and incentives
+  about: How developers respond to the way they are tested, how much each test question should count, and how a coordinated group can manipulate a system built on ratings.
+- id: society
+  name: Societal impacts and governance
+  about: Measuring the social impacts of AI systems, and identifying where technical work can inform AI governance and policy.
+- id: health-education
+  name: Health and education
+  about: Testing AI on the work clinicians do, and studying how students learn to solve problems.

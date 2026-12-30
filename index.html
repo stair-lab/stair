@@ -1,0 +1,64 @@
+---
+layout: default
+---
+<section class="hero wrap{% if site.home_photo %} with-photo{% endif %}">
+  <div>
+    <h1>What would it take to trust an AI system?</h1>
+    <p class="lead">STAIR is a Stanford computer science lab working on trustworthy AI. We test whether AI systems, and the benchmarks and safeguards meant to keep them in check, hold up under attack and in everyday use, and we develop methods for steering and aligning models, and for unlearning. Many of our projects are collaborations with researchers in other fields.</p>
+    <p class="actions"><a class="button" href="{{ '/papers/' | relative_url }}">Selected papers</a><a class="button outline" href="{{ '/join/' | relative_url }}">Join the lab</a></p>
+  </div>
+  {%- if site.home_photo %}
+  <img src="{{ site.home_photo | relative_url }}" alt="{{ site.home_photo_alt | escape }}">
+  {%- endif %}
+</section>
+
+<section id="research" class="wrap section">
+  <h2>Research</h2>
+  <div class="areas">
+    {%- for a in site.data.research %}
+    <article>
+      <h3><a href="{{ '/papers/' | relative_url }}#{{ a.id }}">{{ a.name }}</a></h3>
+      <p>{{ a.about }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap section">
+    <h2>Selected papers</h2>
+    <ul class="papers columns">
+      {%- assign home_papers = site.data.papers | where: "home", true | sort: "date" | reverse %}
+      {%- for p in home_papers %}
+      {% include paper.html paper=p %}
+      {%- endfor %}
+    </ul>
+    <p><a class="more" href="{{ '/papers/' | relative_url }}">More papers</a></p>
+  </div>
+</section>
+
+<section id="news" class="wrap section">
+  <h2>Recent news</h2>
+  <dl class="news">
+    {%- for n in site.data.news limit: 6 %}
+    <div><dt>{{ n.date }}</dt><dd>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd></div>
+    {%- endfor %}
+  </dl>
+  <p class="news-more">We post new papers and talks on X: <a class="more" href="https://x.com/{{ site.x }}">@{{ site.x }}</a></p>
+</section>
+
+<section class="wrap cards">
+  <div class="card join-card">
+    <div>
+      <h2>Join the lab</h2>
+      <p>Advice for PhD applicants, Stanford students and postdocs.</p>
+    </div>
+    <a class="button invert" href="{{ '/join/' | relative_url }}">Read the guide</a>
+  </div>
+  <div class="card aims-card">
+    <p class="label">Related center</p>
+    <h2><svg viewBox="0 0 128 128" aria-hidden="true"><rect width="128" height="128" rx="24" fill="#8C1515"/><path fill-rule="evenodd" fill="#fff" d="M64 22 L22 106 H44 L54 80 H74 L84 106 H106 Z M56 70 L64 40 L72 70 Z"/></svg>AI Measurement Science (AIMS)</h2>
+    <p>A new center at Stanford HAI for AI measurement science. It brings together research, teaching and open resources, including a <a href="https://measurementdb.org/">data bank</a>, a <a href="https://aimsbook.org/">textbook</a>, a course and a <a href="https://aimsseminar.org/">seminar series</a>.</p>
+    <a href="https://aims.stanford.edu">aims.stanford.edu</a>
+  </div>
+</section>

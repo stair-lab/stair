@@ -1,0 +1,281 @@
+# Everyone on the People page. To add yourself, copy an entry and edit it.
+#
+#   - name: Ada Lovelace
+#     photo: ada-lovelace.jpg      # square, about 320 px, saved in assets/people/
+#     website: https://example.org
+#     scholar: XXXXXXXXXXXX        # the user= part of your Google Scholar link
+#     x: handle
+#     bluesky: name.bsky.social
+#     linkedin: handle
+#     github: handle
+#     coadvisors: Name           # other advisors, shown as "Co-advised with Name"
+#     cohosts: Name              # the same for postdocs, shown as "Co-hosted with Name"
+#
+# Everything except name is optional. Within a group, keep last names in order.
+# When someone leaves, move their name to the alumni list below.
+
+faculty:
+  - name: Sanmi Koyejo
+    photo: sanmi-koyejo.jpg
+    website: https://cs.stanford.edu/~sanmi/
+    scholar: "EaaOeJwAAAAJ"
+    x: sanmikoyejo
+    role: Director
+    bio: Associate Professor of Computer Science, working on trustworthy AI, from evaluation to safety, security and societal impacts.
+
+postdocs:
+  - name: Youssef Allouah
+    photo: youssef-allouah.jpg
+    website: https://youssefallouah.com/
+    scholar: "kVZu88cAAAAJ"
+    x: ys_alh
+    linkedin: youssef-allouah-8ab264190
+  - name: Nivasini Ananthakrishnan
+    photo: nivasini-ananthakrishnan.jpg
+    website: https://nivasini.github.io/
+    scholar: "xVFrEDwAAAAJ"
+  - name: Joachim Baumann
+    cohosts: Diyi Yang
+    photo: joachim-baumann.jpg
+    website: https://joe-baumann.com/
+    scholar: "0Eunq_cAAAAJ"
+    x: joabaum
+    linkedin: joachimbaumann
+    github: joebaumann
+  - name: Chris Hays
+    cohosts: Tijana Zrnic
+    photo: chris-hays.jpg
+    website: https://johnchrishays.com/
+    scholar: "4w0cA2YAAAAJ"
+    github: johnchrishays
+  - name: Hansol Lee
+    website: https://hansorlee.github.io/
+    scholar: "vmcet8AAAAAJ"
+    linkedin: hansol0913
+    github: hansorlee
+  - name: Kavya Ravichandran
+    cohosts: Rob Reich
+    photo: kavya-ravichandran.jpg
+    website: https://kavyar314.github.io
+    scholar: "UMGph6AAAAAJ"
+    github: kavyar314
+  - name: Alex Spangher
+    photo: alex-spangher.jpg
+    cohosts: Diyi Yang and Daniel Ho
+    website: https://www.alexander-spangher.com/
+    scholar: "pZEaPR8AAAAJ"
+    x: AlexanderSpangh
+    bluesky: alex2awesome.bsky.social
+    github: alex2awesome
+  - name: Zeyu Tang
+    photo: zeyu-tang.jpg
+    website: https://zeyu.one/
+    scholar: "brOB4pIAAAAJ"
+    x: zeyu1tang
+    linkedin: zeyu-tang-multi-agent-system
+    github: zeyutang
+  - name: Haoran Zhang
+    photo: haoran-zhang.jpg
+    website: https://haoran.ca/
+    scholar: "6aWRAPkAAAAJ"
+    github: hzhang0
+
+phd_students:
+  - name: Ahmed Ahmed
+    coadvisors: Percy Liang
+    photo: ahmed-ahmed.jpg
+    website: https://ahmedsqred.com/
+    scholar: "_W0keMEAAAAJ"
+    x: AhmedSQRD
+    linkedin: ahmed-ahmed-13914510a
+    github: ahmeda14960
+  - name: Ruhana Azam
+    photo: ruhana-azam.jpg
+    scholar: "8j7vrfwAAAAJ"
+  - name: Suhana Bedi
+    coadvisors: Nigam Shah
+    photo: suhana-bedi.jpg
+    website: https://suhana13.github.io
+    scholar: "jiu9TasAAAAJ"
+    x: BediSuhana42170
+    linkedin: suhana-bedi-486a551b5
+    github: suhana13
+  - name: Nicole Chiou
+    photo: nicole-chiou.jpg
+    scholar: "mD1JjD0AAAAJ"
+    x: nicole_chiou
+    linkedin: nicole-chiou
+  - name: Steven Dillmann
+    coadvisors: Risa Wechsler
+    photo: steven-dillmann.jpg
+    website: https://stevendillmann.github.io/
+    scholar: "mwC8O9sAAAAJ"
+    x: StevenDillmann
+    linkedin: stevendillmann
+    github: StevenDillmann
+  - name: Natalie Dullerud
+    coadvisors: Carlos Guestrin
+    photo: natalie-dullerud.jpg
+    website: https://ndullerud.github.io
+    scholar: "YgoU6w0AAAAJ"
+    linkedin: natalie-dullerud
+    github: ndullerud
+  - name: Enyi Jiang
+    coadvisors: Nancy Amato
+    photo: enyi-jiang.jpg
+    website: https://enyijiang.github.io/
+    scholar: "h6YC9nwAAAAJ"
+    x: enyij2
+    linkedin: enyi-jiang-16a561171
+    github: enyijiang
+  - name: Joshua Kazdan
+    coadvisors: David Donoho
+    photo: joshua-kazdan.jpg
+    scholar: "2qhIm78AAAAJ"
+    linkedin: joshua-kazdan-16ba49201
+  - name: Rui Li
+    photo: rui-li.jpg
+    website: https://ruili33.github.io
+    scholar: "oPWoXicAAAAJ"
+    x: rui__li
+    github: ruili33
+  - name: Ken Liu
+    coadvisors: Percy Liang
+    photo: ken-liu.jpg
+    website: https://ai.stanford.edu/~kzliu
+    x: kenziyuliu
+    bluesky: kzliu.bsky.social
+    linkedin: kenziyuliu
+    github: kenziyuliu
+  - name: Brando Miranda
+    photo: brando-miranda.jpg
+    website: https://brando90.github.io/brandomiranda/
+    scholar: "_NQJoBkAAAAJ"
+    x: BrandoHablando
+    linkedin: brando-miranda-40821046
+    github: brando90
+  - name: Zachary Robertson
+    photo: zachary-robertson.jpg
+    website: https://zrobertson466920.github.io/about
+    scholar: "769PIisAAAAJ"
+    x: zwrobertson
+    linkedin: zrobertson466920
+    github: zrobertson466920
+  - name: Rylan Schaeffer
+    photo: rylan-schaeffer.jpg
+    website: https://rylanschaeffer.github.io/
+    scholar: "6tMEGz8AAAAJ"
+    x: RylanSchaeffer
+    github: RylanSchaeffer
+  - name: Nikil Selvam
+    coadvisors: Ellen Vitercik
+    photo: nikil-selvam.jpg
+    website: https://www.nikilrs.com/
+    scholar: "6GrxeVoAAAAJ"
+    x: NikilSelvam
+    linkedin: nikilselvam
+  - name: Shannon Sequeira
+    scholar: "5xv85ksAAAAJ"
+    linkedin: shannon-s
+  - name: Colin Sullivan
+    photo: colin-sullivan.jpg
+    scholar: "bK7E3X8AAAAJ"
+    linkedin: colin-sullivan-0b636a198
+    github: SullivanC19
+  - name: Sang Truong
+    coadvisors: Nick Haber
+    photo: sang-truong.jpg
+    website: https://cs.stanford.edu/~sttruong/
+    scholar: "oXPm0dAAAAAJ"
+    x: sangttruong
+    linkedin: sangttruong
+    github: sangttruong
+  - name: Alyssa Unell
+    coadvisors: Nigam Shah
+    photo: alyssa-unell.jpg
+    website: https://aunell.github.io/
+    scholar: "7va5hEkAAAAJ"
+    x: AlyssaUnell
+    linkedin: alyssa-unell-a8a9b81a9
+  - name: Yibo Zhang
+    photo: yibo-zhang.jpg
+    website: https://yiboz.me/
+    scholar: "rO8qgYkAAAAJ"
+
+# Students from other groups who are working on a STAIR project now.
+# Check this list every fall.
+student_collaborators:
+  - name: Mike Hardy
+    website: https://michaelhardy.org/
+    scholar: "P3_JTiwAAAAJ"
+  - name: Fangrui Huang
+    photo: fangrui-huang.jpg
+    website: https://fangruih.github.io/
+    scholar: "btUjtvEAAAAJ"
+    x: fangruihuang
+    linkedin: fangrui-huang-762376205
+
+# "next" is the first position after STAIR, plus a faculty job if one followed.
+# It does not need updating when someone moves again.
+alumni:
+  - group: Postdocs
+    people:
+      - name: Pedro Cisneros-Velarde
+        next: VMware Research
+        website: https://sites.google.com/view/pcisnerosv
+      - name: Hejie Cui
+        next: Amazon
+        website: https://hejiecui.com/
+      - name: Andy Haupt
+        next: Fellow, Harvard Kennedy School and Schmidt Sciences
+        website: https://www.andyhaupt.com/
+      - name: Meena Jagadeesan
+        next: Assistant Professor, University of Pennsylvania
+        website: https://mjagadeesan.github.io
+      - name: Farnaz Jahanbakhsh
+        website: https://web.eecs.umich.edu/~farnaz/
+        next: Assistant Professor, University of Michigan
+      - name: Anastasia Koloskova
+        next: Assistant Professor, University of Zurich
+        website: https://koloskova.github.io/
+      - name: Jing Liu
+        next: Mitsubishi Electric Research Laboratories
+        website: https://www.linkedin.com/in/jing-liu-01587bb6
+      - name: Sean Plummer
+        next: Assistant Professor, University of Arkansas
+        website: https://www.linkedin.com/in/sean-plummer-a312a252/
+      - name: Pablo D Robles Granda
+        website: https://grainger.illinois.edu/about/directory/faculty/pdr
+        next: Teaching Assistant Professor, University of Illinois
+      - name: Yu Sun
+        next: OpenAI, then Assistant Professor, University of Washington (incoming)
+        website: https://yueatsprograms.github.io
+      - name: Angelina Wang
+        next: Assistant Professor, Cornell Tech
+        website: https://angelina-wang.infosci.cornell.edu/
+  - group: PhD
+    people:
+      - name: Gaurush Hiranandani
+        next: Amazon
+        website: https://gaurush.com/
+      - name: Berivan Isik
+        next: Google
+        website: https://sites.google.com/view/berivanisik
+      - name: Juho Kim
+        next: Postdoc, University of Southern California
+        website: https://www.linkedin.com/in/juhokim1219/
+      - name: Anka Reuel
+        next: Assistant Professor, Harvard (incoming)
+        website: https://ankareuel.com/
+      - name: Olawale Salaudeen
+        next: Postdoc, MIT and Microsoft Research, then Assistant Professor, University of Illinois (incoming)
+        website: https://olawalesalaudeen.com
+      - name: Katherine Tsai
+        next: Apple
+        website: https://sites.google.com/view/katherinetsai/home
+      - name: Cong Xie
+        next: ByteDance
+        website: https://congxie1108.github.io/
+      - name: Peiye Zhuang
+        next: Snap Research
+        website: https://payeah.net/

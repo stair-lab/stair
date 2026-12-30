@@ -1,0 +1,18 @@
+---
+layout: default
+title: Papers
+description: Selected papers from the STAIR lab at Stanford.
+---
+<div class="wrap page">
+  <h1>Selected papers</h1>
+  <p class="lead">The full list is on <a href="{{ site.scholar | escape }}">Google Scholar</a>.</p>
+  {%- for t in site.data.research %}
+  <h2 id="{{ t.id }}">{{ t.name }}</h2>
+  <ul class="papers">
+    {%- assign theme_papers = site.data.papers | where: "theme", t.id | sort: "date" | reverse %}
+    {%- for p in theme_papers %}
+    {% include paper.html paper=p %}
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+</div>

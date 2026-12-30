@@ -1,0 +1,36 @@
+{%- assign p = include.person -%}
+{%- assign home = p.website -%}
+{%- unless home %}{% if p.scholar %}{% assign home = "https://scholar.google.com/citations?user=" | append: p.scholar %}{% endif %}{% endunless -%}
+<li class="person">
+  {%- if home %}<a class="face" href="{{ home }}" tabindex="-1" aria-hidden="true">{% endif %}
+  {%- if p.photo %}
+  <img src="{{ '/assets/people/' | append: p.photo | relative_url }}" alt="" width="112" height="112" loading="lazy">
+  {%- else %}
+  {%- assign parts = p.name | split: " " %}
+  <span class="initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>
+  {%- endif %}
+  {%- if home %}</a>{% endif %}
+  <span class="name">{% if home %}<a href="{{ home }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</span>
+  {%- if p.role %}
+  <span class="role">{{ p.role }}</span>
+  {%- endif %}
+  {%- if p.coadvisors %}
+  <span class="role">Co-advised with {{ p.coadvisors }}</span>
+  {%- endif %}
+  {%- if p.cohosts %}
+  <span class="role">Co-hosted with {{ p.cohosts }}</span>
+  {%- endif %}
+  {%- if p.bio %}
+  <span class="bio">{{ p.bio }}</span>
+  {%- endif %}
+  {%- if p.website or p.scholar or p.x or p.bluesky or p.linkedin or p.github %}
+  <span class="links">
+    {%- if p.website %}<a href="{{ p.website }}" aria-label="{{ p.name }}: website" title="Website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a>{% endif %}
+    {%- if p.scholar %}<a href="https://scholar.google.com/citations?user={{ p.scholar }}" aria-label="{{ p.name }}: Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg></a>{% endif %}
+    {%- if p.x %}<a href="https://x.com/{{ p.x }}" aria-label="{{ p.name }}: X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>{% endif %}
+    {%- if p.bluesky %}<a href="https://bsky.app/profile/{{ p.bluesky }}" aria-label="{{ p.name }}: Bluesky" title="Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11C10 7 6 4 3 4c0 5 1 8 5 8-3 1-3 4-1 6 2 1 4-1 5-4 1 3 3 5 5 4 2-2 2-5-1-6 4 0 5-3 5-8-3 0-7 3-9 7z"/></svg></a>{% endif %}
+    {%- if p.linkedin %}<a href="https://www.linkedin.com/in/{{ p.linkedin }}" aria-label="{{ p.name }}: LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5.5M8 7.2v.3M12 16.500v-5.500M12 13.500c0-3 4.500-3 4.500 0v3"/></svg></a>{% endif %}
+    {%- if p.github %}<a href="https://github.com/{{ p.github }}" aria-label="{{ p.name }}: GitHub" title="GitHub"><svg class="solid" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>{% endif %}
+  </span>
+  {%- endif %}
+</li>

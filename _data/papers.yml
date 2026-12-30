@@ -1,0 +1,149 @@
+# Selected papers. Each page shows them newest first, by "date" (year-month of the venue).
+# "theme" is a research area id from research.yml; keep two to four papers per area.
+# "home: true" also shows a paper on the home page.
+# "finding" is one plain sentence on what the paper showed; check it against the final version.
+# "authors" keeps the published order. In long lists, "…" marks names left out.
+- title: "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models"
+  finding: GPT-4 usually did better than GPT-3.5 on standard trust benchmarks, but was easier to mislead with adversarial prompts.
+  authors: Boxin Wang, Weixin Chen, Hengzhi Pei, …, Sanmi Koyejo, Dawn Song, Bo Li
+  venue: NeurIPS 2023
+  date: "2023-12"
+  note: Outstanding Paper, Datasets and Benchmarks; NSA Best Scientific Cybersecurity Paper
+  url: https://openreview.net/forum?id=LG70rL5zJU
+  theme: safety
+- title: "No, of Course I Can! Deeper Fine-Tuning Attacks That Bypass Token-Level Safety Mechanisms"
+  finding: Fine-tuning a model to refuse a harmful request first and then answer it got past defenses on open models. On two commercial models, the attack drew a harmful answer to 57% and 72% of 300 harmful test requests, as judged by another model.
+  authors: Joshua Kazdan, Abhay Puri, Rylan Schaeffer, Lisa Yu, Chris Cundy, Jason Stanley, Sanmi Koyejo, Krishnamurthy Dj Dvijotham
+  venue: ICLR 2026
+  date: "2026-04"
+  url: https://openreview.net/forum?id=QzIQgloYgX
+  theme: safety
+  home: true
+- title: "Are Emergent Abilities of Large Language Models a Mirage?"
+  finding: Apparent sudden jumps in a model’s ability can come from the choice of metric.
+  authors: Rylan Schaeffer, Brando Miranda, Sanmi Koyejo
+  venue: NeurIPS 2023
+  date: "2023-12"
+  note: Outstanding Paper
+  url: https://openreview.net/forum?id=ITw9edRDlD
+  theme: evaluation
+  home: true
+- title: "SWE-chat: Coding Agent Interactions From Real Users in the Wild"
+  finding: Across 13,000 real coding sessions, 56% of the code written by AI agents survived into what users committed.
+  authors: Joachim Baumann, Vishakh Padmakumar, Xiang Li, John Yang, Diyi Yang, Sanmi Koyejo
+  venue: COLM 2026
+  date: "2026-10"
+  url: https://openreview.net/forum?id=KMAxjswrFe
+  theme: evaluation
+- title: "Certified Unlearning for Neural Networks"
+  finding: A method that removes the influence of specific training examples from a neural network, with a formal guarantee.
+  authors: Anastasia Koloskova, Youssef Allouah, Animesh Jha, Rachid Guerraoui, Sanmi Koyejo
+  venue: ICML 2025
+  date: "2025-07"
+  url: https://openreview.net/forum?id=3rWQlV3s1I
+  theme: behavior
+- title: "Aligning Compound AI Systems via System-level DPO"
+  finding: Trains systems made of several models together, using preferences about their final output.
+  authors: Xiangwen Wang, Yibo Jacky Zhang, Zhoujie Ding, Katherine Tsai, Haolun Wu, Sanmi Koyejo
+  venue: NeurIPS 2025
+  date: "2025-12"
+  url: https://openreview.net/forum?id=6IuURCuooO
+  theme: behavior
+- title: "Strategic Evaluation: Incentivizing AI Capability Coverage with Private Evaluation"
+  finding: A game theory model in which randomized private tests encourage developers to cover more of the tasks society cares about. Repeated disclosure of the tests can undo that.
+  authors: Sang Truong, Serena Lutong Wang, Nick Haber, Sanmi Koyejo
+  venue: NeurIPS 2026, Evaluations and Datasets
+  date: "2026-12"
+  url: https://openreview.net/forum?id=RDooecvZ8l
+  theme: incentives
+  home: true
+- title: "Gaming Consensus: Coordinated Manipulation in Crowdsourced Fact-Checking"
+  finding: In historical data from a deployed fact-checking system, up to 10.7% of lower quality notes could be pushed over the consensus threshold with fewer than ten ratings.
+  authors: Nikil Roashan Selvam, Jay Baxter, Sophie Hilgard, Brad Miller, Keith Coleman, Ellen Vitercik, Sanmi Koyejo
+  venue: ICML 2026
+  date: "2026-07"
+  url: https://openreview.net/forum?id=MMmO3hxYsK
+  theme: incentives
+- title: "Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs"
+  finding: Treating every demographic group identically is sometimes the wrong goal, and common fairness tests miss this.
+  authors: Angelina Wang, Michelle Phan, Daniel E. Ho, Sanmi Koyejo
+  venue: ACL 2025
+  date: "2025-07"
+  note: Best Paper
+  url: https://openreview.net/forum?id=KMYmbQm2CT
+  theme: society
+  home: true
+- title: "Open Problems in Technical AI Governance"
+  finding: Maps the field of technical AI governance and lays out open problems in monitoring, risk assessment and compliance.
+  authors: Anka Reuel, Ben Bucknall, Stephen Casper, …, Sanmi Koyejo, Mykel J. Kochenderfer, Robert Trager
+  venue: TMLR 2025
+  date: "2025-04"
+  url: https://openreview.net/forum?id=1nO4qFMiS0
+  theme: society
+- title: "Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM"
+  finding: Medical licensing exams miss much of what clinicians do, so this evaluation is organized around 121 real medical tasks that clinicians helped define.
+  authors: Suhana Bedi, Hejie Cui, Miguel Fuentes, …, Sanmi Koyejo, …, Nigam H. Shah
+  venue: Nature Medicine 2026
+  date: "2026-03"
+  url: https://doi.org/10.1038/s41591-025-04151-2
+  theme: health-education
+- title: "A Dataset for Modeling Iterative Problem-Solving"
+  finding: Over 3 million code submissions from 3,286 undergraduates show how students revise their work after feedback, and which models can predict it.
+  authors: Fagun Patel, Sang Truong, Duc Quang Nguyen, Kazunori Fukuhara, Nick Haber, Ben Domingue, Sanmi Koyejo
+  venue: Findings of EMNLP 2026
+  date: "2026-11"
+  url: https://openreview.net/forum?id=cnfKOerzBG
+  theme: health-education
+- title: "Failures to Find Transferable Image Jailbreaks Between Vision-Language Models"
+  finding: Across more than 40 vision-language models, image jailbreaks built to break one model rarely worked on others.
+  authors: Rylan Schaeffer, Dan Valentine, Luke Bailey, …, Sanmi Koyejo, Ethan Perez
+  venue: ICLR 2025
+  date: "2025-04"
+  url: https://arxiv.org/abs/2407.15211
+  theme: safety
+- title: "How Do Large Language Monkeys Get Their Power (Laws)?"
+  finding: Over many attempts, average success follows a power law, even though the chance of failing any one problem falls exponentially. A small number of very hard problems explains the difference.
+  authors: Rylan Schaeffer, Joshua Kazdan, John Hughes, …, Azalia Mirhoseini, Sanmi Koyejo
+  venue: ICML 2025
+  date: "2025-07"
+  note: Oral
+  url: https://openreview.net/forum?id=QqVZ28qems
+  theme: evaluation
+- title: "Learning to (Learn at Test Time): RNNs with Expressive Hidden States"
+  finding: A sequence model whose hidden state is itself a small model that keeps learning as it reads, so it can keep making use of longer context.
+  authors: Yu Sun, Xinhao Li, Karan Dalal, …, Sanmi Koyejo, Tatsunori Hashimoto, Carlos Guestrin
+  venue: ICML 2025
+  date: "2025-07"
+  note: Spotlight
+  url: https://openreview.net/forum?id=wXfuOj9C7L
+  theme: behavior
+  home: true
+- title: "Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review"
+  finding: Of 519 studies that tested language models for health care, only 5% used data from real patient care.
+  authors: Suhana Bedi, Yutong Liu, Lucy Orr-Ewing, Dev Dash, Sanmi Koyejo, …, Nigam H. Shah
+  venue: JAMA 2025
+  date: "2025-01"
+  url: https://doi.org/10.1001/jama.2024.21700
+  theme: health-education
+  home: true
+- title: "Welfare, Improvability, and Variance: A Principal-Agent Approach to Optimal Benchmark Item Aggregation"
+  finding: Benchmarks usually count every question equally. This model shows that a question’s weight should depend on its value to society, how easily models can improve on it, and how noisy its scores are.
+  authors: Andreas Haupt, Justin Hartenstein, Anka Reuel, Mykel Kochenderfer, Sanmi Koyejo
+  venue: NeurIPS 2026, Evaluations and Datasets
+  date: "2026-12"
+  url: https://openreview.net/forum?id=yF6rmSx7l7
+  theme: incentives
+- title: "Who Evaluates AI’s Social Impacts? Mapping Coverage and Gaps in First and Third Party Evaluations"
+  finding: A review of 186 reports by AI developers and 248 outside evaluations. Developers said little about social impacts, while outside evaluators covered bias and harmful content more fully.
+  authors: Anka Reuel, Avijit Ghosh, Jenny Chim, …, Sanmi Koyejo, Irene Solaiman
+  venue: ICML 2026
+  date: "2026-07"
+  url: https://proceedings.mlr.press/v306/reuel26a.html
+  theme: society
+- title: "Item Response Scaling Laws: A Measurement Theory Approach for Efficient and Generalizable Neural Scaling Estimation"
+  finding: After a one-time calibration, about 50 questions per benchmark are enough to estimate how a model’s performance scales.
+  authors: Sang T. Truong, Yuheng Tu, Rylan Schaeffer, Sanmi Koyejo
+  venue: ICML 2026
+  date: "2026-07"
+  url: https://proceedings.mlr.press/v306/truong26b.html
+  theme: evaluation

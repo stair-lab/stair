@@ -1,0 +1,41 @@
+---
+layout: default
+title: People
+description: Faculty, postdocs, PhD students and alumni of the STAIR lab at Stanford.
+---
+<div class="wrap page">
+  <h1>People</h1>
+  <p class="lead">STAIR is a research group in Stanford Computer Science, directed by Sanmi Koyejo.</p>
+
+  <h2>Faculty</h2>
+  <ul class="director">
+    {%- for p in site.data.people.faculty %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2 id="postdocs">Postdocs</h2>
+  <ul class="people">
+    {%- for p in site.data.people.postdocs %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>PhD students</h2>
+  <ul class="people">
+    {%- for p in site.data.people.phd_students %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>Affiliated students</h2>
+  <ul class="people">
+    {%- for p in site.data.people.student_collaborators %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>Alumni</h2>
+  <p class="note alumni-key">First position after STAIR</p>
+  {%- for g in site.data.people.alumni %}
+  <h3>{{ g.group }}</h3>
+  <ul class="alumni">
+    {%- for p in g.people %}
+    <li>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.next %}<span class="next">{{ p.next }}</span>{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+  <p class="alumni-note">Many master’s and undergraduate students have also worked on STAIR projects and co-authored our papers. We are grateful to all of them.</p>
+</div>

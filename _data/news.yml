@@ -1,0 +1,13 @@
+# Newest first. The home page shows the first six.
+- date: "2027"
+  text: AI Measurement Science ([AIMS](https://aims.stanford.edu)), a new Stanford center, launches in early 2027.
+- date: Dec 2026
+  text: "Our papers at NeurIPS included [a game theory model of how private tests shape what AI developers work on](https://openreview.net/forum?id=RDooecvZ8l) and [a study of how to select data to remove in language model unlearning](https://openreview.net/forum?id=CB3S2eQqCk)."
+- date: Oct 2026
+  text: "Our papers at COLM included [a study of what 56 AI benchmarks measure](https://openreview.net/forum?id=889XnQKyhM) and [SWE-chat](https://openreview.net/forum?id=KMAxjswrFe), a dataset of 13,000 real sessions with coding agents."
+- date: Jul 2026
+  text: Two position papers with STAIR authors were orals at ICML. One argues against [automating peer review](https://openreview.net/forum?id=128yyxUoRk) before it has been properly tested; the other is about [what benchmark-driven AI misses](https://openreview.net/forum?id=RzWlUbmRJi).
+- date: Apr 2026
+  text: "At ICLR we presented [a fine-tuning attack](https://openreview.net/forum?id=QzIQgloYgX) that teaches a model to refuse a harmful request and then answer it anyway."
+- date: Mar 2026
+  text: "[MedHELM](https://doi.org/10.1038/s41591-025-04151-2), an evaluation of language models on medical tasks, appeared in *Nature Medicine*."
