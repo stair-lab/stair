@@ -23,6 +23,12 @@ faculty:
     role: Director
     bio: Associate Professor of Computer Science, working on trustworthy AI, from evaluation to safety, security and societal impacts.
 
+research_staff:
+  - name: Yegor Denisov-Blanch
+    role: Research Scientist
+    website: https://profiles.stanford.edu/yegor-denisov-blanch
+    linkedin: ydenisov
+
 postdocs:
   - name: Youssef Allouah
     photo: youssef-allouah.jpg

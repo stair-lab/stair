@@ -1,7 +1,7 @@
 ---
 layout: default
 title: People
-description: Faculty, postdocs, PhD students and alumni of the STAIR lab at Stanford.
+description: Faculty, research staff, postdocs, PhD students and alumni of the STAIR lab at Stanford.
 ---
 <div class="wrap page">
   <h1>People</h1>
@@ -10,6 +10,11 @@ description: Faculty, postdocs, PhD students and alumni of the STAIR lab at Stan
   <h2>Faculty</h2>
   <ul class="director">
     {%- for p in site.data.people.faculty %}{% include person.html person=p %}{% endfor -%}
+  </ul>
+
+  <h2>Research staff</h2>
+  <ul class="people">
+    {%- for p in site.data.people.research_staff %}{% include person.html person=p %}{% endfor -%}
   </ul>
 
   <h2 id="postdocs">Postdocs</h2>
