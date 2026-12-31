@@ -224,6 +224,14 @@ student_collaborators:
     x: fangruihuang
     linkedin: fangrui-huang-762376205
 
+# Visitors and others on a STAIR project now: name and one public link.
+# Each listing lasts for the academic year. Check this list every fall.
+affiliates:
+  - name: Akshay Paruchuri
+    website: https://akshayparuchuri.com/
+  - name: Nhi Truong
+    website: https://nhintruong.github.io/
+
 # "next" is the first position after STAIR, plus a faculty job if one followed.
 # It does not need updating when someone moves again.
 alumni:

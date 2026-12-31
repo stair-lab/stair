@@ -32,6 +32,14 @@ description: Faculty, research staff, postdocs, PhD students and alumni of the S
     {%- for p in site.data.people.student_collaborators %}{% include person.html person=p %}{% endfor -%}
   </ul>
 
+  <h2>Visitors and affiliates</h2>
+  <ul class="alumni">
+    {%- for p in site.data.people.affiliates %}
+    <li>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</li>
+    {%- endfor %}
+  </ul>
+  <p class="note affiliates-note">Working with us and not listed? <a href="mailto:{{ site.email }}">Let us know</a>.</p>
+
   <h2>Alumni</h2>
   <p class="note alumni-key">First position after STAIR</p>
   {%- for g in site.data.people.alumni %}
