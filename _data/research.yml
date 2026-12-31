@@ -9,7 +9,7 @@
   about: What a benchmark score really tells us, and what people do with models outside the lab.
 - id: behavior
   name: Changing model behavior
-  about: Building models that keep learning at test time, align with human preferences, and protect the privacy of training data.
+  about: Building models that keep learning at test time, align with human preferences, and can unlearn specific training data.
 - id: incentives
   name: Incentives and mechanism design
   about: How developers respond to the way they are tested, how much each test question should count, and how a coordinated group can manipulate a system built on ratings.
