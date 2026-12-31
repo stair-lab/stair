@@ -1,6 +1,8 @@
 # Selected papers. Each page shows them newest first, by "date" (year-month of the venue).
 # "theme" is a research area id from research.yml; keep two to four papers per area.
-# "home: true" also shows a paper on the home page.
+# The home page shows one paper per area and changes once a day.
+# "pin: true" keeps a paper there every day. "home: true" is the one shown
+# when a browser blocks scripts; keep exactly one per area.
 # "finding" is one plain sentence on what the paper showed; check it against the final version.
 # "authors" keeps the published order. In long lists, "…" marks names left out.
 - title: "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models"
@@ -28,6 +30,7 @@
   url: https://openreview.net/forum?id=ITw9edRDlD
   theme: evaluation
   home: true
+  pin: true
 - title: "SWE-chat: Coding Agent Interactions From Real Users in the Wild"
   finding: Across 13,000 real coding sessions, 56% of the code written by AI agents survived into what users committed.
   authors: Joachim Baumann, Vishakh Padmakumar, Xiang Li, John Yang, Diyi Yang, Sanmi Koyejo
@@ -73,6 +76,7 @@
   url: https://openreview.net/forum?id=KMYmbQm2CT
   theme: society
   home: true
+  pin: true
 - title: "Open Problems in Technical AI Governance"
   finding: Maps the field of technical AI governance and lays out open problems in monitoring, risk assessment and compliance.
   authors: Anka Reuel, Ben Bucknall, Stephen Casper, …, Sanmi Koyejo, Mykel J. Kochenderfer, Robert Trager

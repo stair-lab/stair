@@ -1,5 +1,5 @@
 {%- assign p = include.paper -%}
-<li>
+<li{% if include.rotate %} data-area="{{ p.theme }}"{% if p.pin %} data-pin{% endif %}{% unless p.home %} hidden{% endunless %}{% endif %}>
   <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
   {%- if p.finding %}
   <p class="finding">{{ p.finding }}</p>

@@ -27,12 +27,30 @@ layout: default
 <section class="band">
   <div class="wrap section">
     <h2>Selected papers</h2>
-    <ul class="papers columns">
-      {%- assign home_papers = site.data.papers | where: "home", true | sort: "date" | reverse %}
+    <ul class="papers columns" id="home-papers">
+      {%- assign home_papers = site.data.papers | sort: "date" | reverse %}
       {%- for p in home_papers %}
-      {% include paper.html paper=p %}
+      {% include paper.html paper=p rotate=true %}
       {%- endfor %}
     </ul>
+    <script>
+      // One paper per area, changing once a day. Pinned papers always stay.
+      (function () {
+        var now = new Date();
+        var day = Math.floor((now - now.getTimezoneOffset() * 60000) / 86400000);
+        var areas = {};
+        document.querySelectorAll('#home-papers > li').forEach(function (li) {
+          (areas[li.dataset.area] = areas[li.dataset.area] || []).push(li);
+        });
+        Object.keys(areas).sort().forEach(function (name, k) {
+          var list = areas[name], n = list.length;
+          var pinned = list.filter(function (li) { return 'pin' in li.dataset; })[0];
+          // The second term shifts areas against each other so the sets vary.
+          var pick = pinned || list[(day + k * Math.floor(day / n)) % n];
+          list.forEach(function (li) { li.hidden = li !== pick; });
+        });
+      })();
+    </script>
     <p><a class="more" href="{{ '/papers/' | relative_url }}">More papers</a></p>
   </div>
 </section>
