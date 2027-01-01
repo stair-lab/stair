@@ -12,7 +12,7 @@ Apply through the Stanford PhD program that fits you best. Most of our students 
 
 ## Stanford PhD students
 
-Email [Sanmi Koyejo](mailto:{{ site.email }}) early, ideally a quarter ahead, with a short note on the research you’d like to do. We can’t take new students every quarter.
+Email [Sanmi Koyejo](mailto:sanmi@cs.stanford.edu) early, ideally a quarter ahead, with a short note on the research you’d like to do. We can’t take new students every quarter.
 
 ## Stanford undergraduates and MS students
 
