@@ -6,9 +6,9 @@
   "outputDirectory": "_site",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/team/:path*", "destination": "/people/", "permanent": true },
-    { "source": "/members/:path*", "destination": "/people/", "permanent": true },
-    { "source": "/research/:path*", "destination": "/#research", "permanent": true },
-    { "source": "/teaching/:path*", "destination": "/", "permanent": false }
+    { "source": "/team/(.*)", "destination": "/people/", "permanent": true },
+    { "source": "/members/(.*)", "destination": "/people/", "permanent": true },
+    { "source": "/research/(.*)", "destination": "/#research", "permanent": true },
+    { "source": "/teaching/(.*)", "destination": "/", "permanent": false }
   ]
 }
