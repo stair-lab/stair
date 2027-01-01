@@ -44,7 +44,7 @@ description: Faculty, postdocs, PhD students, research staff and alumni of the S
   <h3>{{ g.group }}</h3>
   <ul class="alumni">
     {%- for p in g.people %}
-    <li>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.next %}<span class="next">{{ p.next }}</span>{% endif %}</li>
+    <li>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.next %}<span class="next">{{ p.next }}</span>{% endif %}{% if p.coadvisors %}<span class="next">Co-advised with {{ p.coadvisors }}</span>{% endif %}{% if p.cohosts %}<span class="next">Co-hosted with {{ p.cohosts }}</span>{% endif %}</li>
     {%- endfor %}
   </ul>
   {%- endfor %}

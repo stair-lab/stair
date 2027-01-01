@@ -238,18 +238,22 @@ alumni:
   - group: Postdocs
     people:
       - name: Pedro Cisneros-Velarde
+        cohosts: Nancy Amato
         next: VMware Research
         website: https://sites.google.com/view/pcisnerosv
       - name: Hejie Cui
+        cohosts: Nigam Shah
         next: Amazon
         website: https://hejiecui.com/
       - name: Andy Haupt
         next: Fellow, Harvard Kennedy School and Schmidt Sciences
         website: https://www.andyhaupt.com/
       - name: Meena Jagadeesan
+        cohosts: Tatsunori Hashimoto
         next: Assistant Professor, University of Pennsylvania
         website: https://mjagadeesan.github.io
       - name: Farnaz Jahanbakhsh
+        cohosts: Michael Bernstein
         website: https://web.eecs.umich.edu/~farnaz/
         next: Assistant Professor, University of Michigan
       - name: Anastasia Koloskova
@@ -265,9 +269,11 @@ alumni:
         website: https://grainger.illinois.edu/about/directory/faculty/pdr
         next: Teaching Assistant Professor, University of Illinois
       - name: Yu Sun
+        cohosts: Carlos Guestrin and Tatsunori Hashimoto
         next: OpenAI, then Assistant Professor, University of Washington (incoming)
         website: https://yueatsprograms.github.io
       - name: Angelina Wang
+        cohosts: Daniel Ho
         next: Assistant Professor, Cornell Tech
         website: https://angelina-wang.infosci.cornell.edu/
   - group: PhD
@@ -276,12 +282,15 @@ alumni:
         next: Amazon
         website: https://gaurush.com/
       - name: Berivan Isik
+        coadvisors: Tsachy Weissman
         next: Google
         website: https://sites.google.com/view/berivanisik
       - name: Juho Kim
+        coadvisors: Mohammed El-Kebir
         next: Postdoc, University of Southern California
         website: https://www.linkedin.com/in/juhokim1219/
       - name: Anka Reuel
+        coadvisors: Mykel Kochenderfer
         next: Assistant Professor, Harvard (incoming)
         website: https://ankareuel.com/
       - name: Olawale Salaudeen
@@ -291,9 +300,11 @@ alumni:
         next: Apple
         website: https://sites.google.com/view/katherinetsai/home
       - name: Cong Xie
+        coadvisors: Indranil Gupta
         next: ByteDance
         website: https://congxie1108.github.io/
       - name: Peiye Zhuang
+        coadvisors: Alexander Schwing
         next: Snap Research
         website: https://payeah.net/
   - group: Research staff
