@@ -61,12 +61,6 @@ postdocs:
     scholar: "vmcet8AAAAAJ"
     linkedin: hansol0913
     github: hansorlee
-  - name: Akshay Paruchuri
-    website: https://akshayparuchuri.com/
-    scholar: "tc0M7WwAAAAJ"
-    x: Yahskapar
-    linkedin: akshayparuchuri
-    github: yahskapar
   - name: Kavya Ravichandran
     cohosts: Rob Reich
     photo: kavya-ravichandran.jpg
@@ -233,6 +227,8 @@ student_collaborators:
 # Visitors and others on a STAIR project now: name and one public link.
 # Each listing lasts for the academic year. Check this list every fall.
 affiliates:
+  - name: Akshay Paruchuri
+    website: https://akshayparuchuri.com/
   - name: Nhi Truong
     website: https://nhintruong.github.io/
 
